@@ -1,5 +1,4 @@
-import pytest
-from app import app, items
+from app import items
 
 
 def test_add_item():
